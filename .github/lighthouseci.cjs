@@ -1,4 +1,3 @@
-// Local checked-in/built pages only; never upload to public report storage.
 module.exports = {
   "ci": {
     "collect": {

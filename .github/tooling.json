@@ -11,14 +11,6 @@
     "fork_pull_requests": "github-hosted-read-only"
   },
   "native_secret_scanning": "enabled-with-push-protection",
-  "codecov": {
-    "status": "configured-awaiting-account-activation",
-    "coverage_workflows": [
-      "ci.yml"
-    ],
-    "upload_switch": "CODECOV_UPLOAD_ENABLED",
-    "uploads_enabled_by_rollout": false
-  },
   "lighthouse_ci": "local-production-build-workflow",
   "gameci": "not-a-unity-project"
 }
