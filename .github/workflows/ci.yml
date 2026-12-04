@@ -35,7 +35,7 @@ jobs:
           container=$(docker run --detach --read-only --cap-drop=ALL --security-opt=no-new-privileges -p 127.0.0.1::8080 commit-site:ci)
           trap 'docker rm --force "$container" >/dev/null' EXIT
           origin="http://$(docker port "$container" 8080/tcp)"
-          status=$(curl --silent --show-error --retry 5 --retry-connrefused --max-time 5 -o "$RUNNER_TEMP/commit-index.html" -w '%{http_code}' "$origin/")
+          status=$(curl --silent --show-error --retry 10 --retry-all-errors --retry-delay 1 --max-time 5 -o "$RUNNER_TEMP/commit-index.html" -w '%{http_code}' "$origin/") || { docker logs "$container"; exit 1; }
           test "$status" = 200
           cmp index.html "$RUNNER_TEMP/commit-index.html"
           curl --fail --silent --show-error "$origin/app.js" | cmp app.js -
