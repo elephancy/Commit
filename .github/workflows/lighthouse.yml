@@ -8,8 +8,7 @@ on:
       - "app.js"
       - "styles.css"
       - "Logo.*"
-      - "_headers"
-      - "package.json"
+      - "robots.txt"
       - ".github/lighthouseci.cjs"
       - ".github/workflows/lighthouse.yml"
   pull_request:
@@ -18,8 +17,7 @@ on:
       - "app.js"
       - "styles.css"
       - "Logo.*"
-      - "_headers"
-      - "package.json"
+      - "robots.txt"
       - ".github/lighthouseci.cjs"
       - ".github/workflows/lighthouse.yml"
   workflow_dispatch:
