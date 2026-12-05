@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+dist/
+build/
+.DS_Store
+
+# Local dependencies, build output, and data
+.env
+.env.*
+/datasets/
+!.env.example
+!.env.sample
+!.env.template
